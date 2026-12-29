@@ -65,3 +65,15 @@ python3 stitchvid.py sc hdc dc              # يبني stitchvids/stitch-<key>.m
 
 - منشور: 1.1.0 — الواجهة الجديدة + 10 فيديوهات غرز من إنتاجنا.
 - ناقص: فيديوهات خطوات القطع (6–8 قطع)، و12 صورة قطعة بلا صورة مرخّصة مطابقة (تظهر بكرت "الصورة قريباً" بلا أي رسم).
+
+## 8) نسخة 1.2.0 (2026-12-29)
+
+- versionCode 8، versionName 1.2.0، الحجم 12,202,211 بايت، md5 `2d62d81a484f730ec3588341aff57079`.
+- الجديد: 3 فيديوهات خطوات قطع (أخطبوط، دبدوب، أرنب) + فيديوهي الغرزتين الناقصتين (الحلقة الخلفية فقط، الدائرة الحلزونية) + 3 صور قطع حقيقية مرخّصة ومربوطة بالبطاقات.
+- إصلاح: مسار فيديوهات الغرز كان مكسوراً في 1.1.0 (`videos/videos/x.mp4.mp4`)؛ وقص الكرت 4:5 صار `object-position:center 35%`.
+- إنتاج فيديوهات القطع: `piecevid.py` (يستورد `stitchvid.py` ويضيف مواصفات القطع في `PIECES`). الأوامر:
+  `python3 piecevid.py --audio octo bear bunny` ثم `python3 piecevid.py octo bear bunny` → `piecevids/stitch-<key>.mp4`، بعدها انسخها إلى `app/videos/piece-<name>.mp4`.
+  تنبيه: `stitchvid.FR` ثابت على `stitchvids/frames`، فشغّل الفيديوهات **واحد ورا التاني** مش بالتوازي (وإلا الإطارات بتتداخل).
+- فيديوهات الغرزتين الجديدتين: `python3 stitch2.py blo spiral`.
+- ربط الصور: `app/data-photos.js` (WOOL.photos + WOOL.itemPhotos + WOOL.itemCredit + WOOL.isNew) و`CREDITS.md`.
+- مفتاح التوقيع: `keys/wool.keystore` (خارج المستودع) وكلمة السر من `WOOL_STOREPASS` أو `keys/.storepass`. لا تُرفع على أي مستودع عام.

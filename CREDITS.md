@@ -39,3 +39,21 @@
 كل رابط أعلاه يبدأ بـ `https://commons.wikimedia.org/wiki/` .
 
 التعديلات: قص مربّع، تكبير وتحريك (Ken Burns)، نص عربي فوق الصورة، وتعليق صوتي عربي من إنتاجنا.
+
+## إضافات نسخة 1.2.0
+
+### صور قطع جديدة (app/img)
+
+| الملف | القطعة | المصدر | المؤلف | الرخصة |
+|---|---|---|---|---|
+| octopus.jpg | أخطبوط أميغورومي | https://commons.wikimedia.org/wiki/File:Amigurumi.Kleine_octopus.jpg | Fiene-Fleur | CC BY 4.0 |
+| bear.jpg | دبدوب كروشيه | https://commons.wikimedia.org/wiki/File:Amigurumi-bear.jpg | Thesunandtheturtle | CC BY-SA 4.0 |
+| bunny.jpg | أرنب كروشيه | https://commons.wikimedia.org/wiki/File:Crocheted_little_bunny.jpg | רחל1 | CC BY-SA 4.0 |
+
+هالصور مستعملة كمان كلقطة تعريفية بفيديوهات القطع، وسطر المصدر مكتوب تحت الصورة داخل التطبيق (شاشة القطعة) وفي شبكة "إلهام".
+
+### فيديوهات من إنتاجنا (app/videos)
+
+- `piece-octopus.mp4` (59 ثانية)، `piece-bear.mp4` (61 ثانية)، `piece-bunny.mp4` (50 ثانية): خطوات قطع، صور حقيقية من الجدول أعلاه وصور المواد، تعليق صوتي عربي (gTTS)، وحركة تكبير وتحريك. مبنية بـ`piecevid.py`.
+- `stitch-blo.mp4` و`stitch-spiral.mp4`: فيديوهات الغرزتين الناقصتين (الحلقة الخلفية فقط، الدائرة الحلزونية)، بنفس أسلوب فيديوهات الغرز العشرة السابقة.
+- كل الفيديوهات من إنتاجنا: ما في ولا مقطع منقول من تطبيق أو قناة تانية.
